@@ -1,7 +1,7 @@
 Echoes Player theme is implemented with [css variables](https://developer.mozilla.org/en-US/docs/Web/CSS/Using_CSS_variables). 
 
 The main and only variables which are used all over the app, are defined under the "app-root" element.  
-You can easily inspect the application via Chrome devtools (or other browser's devtool) and inspect the body element for the css vars, i.e:  
+You can easily inspect the application via Chrome devtools (or other browser's devtool) and inspect the "app-root" element for the css vars, i.e:  
  <img width="75%" alt="screen shot 2017-09-27 at 6 47 17 pm" src="https://user-images.githubusercontent.com/878660/30923957-f942965e-a3b5-11e7-9416-6211488ba3a9.png">
 
 ## Adding A New Theme To Echoes Player
